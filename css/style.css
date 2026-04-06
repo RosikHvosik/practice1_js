@@ -1,0 +1,21 @@
+table {
+    border-collapse: collapse;
+    border: 1px solid black
+}
+
+tr:first-child{
+    background-color: lightgray;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+th{
+    background-color: lightslategrey;
+}
+td {
+    background-color: lightgray;
+}
